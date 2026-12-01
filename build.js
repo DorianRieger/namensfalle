@@ -32,7 +32,7 @@ const STUFEN = { 1: 'ärgerlich', 2: 'fies', 3: 'richtig fies' };
 const punkte = n => '●'.repeat(n) + '○'.repeat(3 - n);
 
 function fill(t, vars) {
-  return t.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => (k in vars ? vars[k] : m));
+  return t.replace(/\{\{([A-Z0-9_]+)\}\}/g, (m, k) => (k in vars ? vars[k] : m));
 }
 function write(rel, content) {
   const p = path.join(DIST, rel);
