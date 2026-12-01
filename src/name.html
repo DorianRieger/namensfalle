@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+{{HEAD_EXTRA}}
+<link rel="stylesheet" href="/style.css">
+</head>
+<body data-auto="{{AUTO}}" data-name="{{NAME_RAW}}">
+<header class="kopf">
+  <a class="logo" href="/" aria-label="{{NAME}} – Startseite"><span class="logo-fall" aria-hidden="true">🪤</span> {{NAME}}</a>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>{{H1}}</h1>
+    <p class="lead">{{INTRO}}</p>
+
+    <form id="formular" class="karte" autocomplete="off" novalidate>
+      <p class="widget-titel">{{WIDGET_TITLE}}</p>
+      <div class="felder">
+        <label>Vorname
+          <input id="vorname" name="vorname" type="text" maxlength="30" value="{{VORNAME_VALUE}}" autocapitalize="words">
+        </label>
+        <label>Nachname <span class="optional">(optional)</span>
+          <input id="nachname" name="nachname" type="text" maxlength="30" value="{{NACHNAME_VALUE}}" autocapitalize="words">
+        </label>
+      </div>
+      <button id="pruefen" type="submit" class="knopf">Name prüfen</button>
+      <p id="fehler" class="fehler" role="alert" hidden></p>
+    </form>
+  </section>
+
+  <section id="ergebnis" class="ergebnis" aria-live="polite">{{STATIC}}</section>
+
+  <section id="wege" class="wege">
+    <h2>Und jetzt?</h2>
+    <div class="wege-raster">
+      <button type="button" class="weg" id="weg-neu"><strong>Anderen Namen prüfen</strong><span>Noch ein Kandidat?</span></button>
+      <button type="button" class="weg" id="weg-eigen"><strong>Meinen eigenen Namen</strong><span>Mal sehen, was dir früher passiert ist.</span></button>
+      <button type="button" class="weg weg-bald" id="weg-gen" disabled><strong>Namensgenerator</strong><span>Kommt bald.</span></button>
+    </div>
+    <button type="button" class="knopf knopf-hell" id="teilen">Ergebnis teilen</button>
+    <p id="teilen-info" class="klein" role="status" hidden></p>
+  </section>
+
+  {{SIBLINGS}}
+</main>
+
+<footer class="fuss">
+  <p class="klein">Eine Orientierungshilfe, kein Urteil: Kinder sind kreativer als jede Liste. Deine Eingaben bleiben in deinem Browser und werden weder gespeichert noch gesendet.</p>
+  <nav class="klein"><a href="/namen/">Alle Vornamen</a> · <a href="/nachnamen/">Alle Nachnamen</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/ueber/">Über {{NAME}}</a></nav>
+</footer>
+
+<script src="/reim.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+:root {
+  --bg: #fbf6ee;
+  --karte: #ffffff;
+  --text: #2b2622;
+  --leise: #6b625a;
+  --linie: #eadfce;
+  --akzent: #d9633b;
+  --akzent-dunkel: #b84d29;
+  --gruen: #3f8f6b;
+  --gelb: #d99a1c;
+  --rot: #c9402f;
+  --radius: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1f1b18; --karte: #2a2521; --text: #f3ece3; --leise: #b3a799;
+    --linie: #3d352e; --akzent: #ee7a52; --akzent-dunkel: #ff9068;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.55 ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+main, .kopf, .fuss { width: 100%; max-width: 680px; margin: 0 auto; padding: 0 16px; }
+.kopf { padding-top: 16px; }
+.logo { color: var(--text); text-decoration: none; font-weight: 800; font-size: 1.15rem; letter-spacing: .01em; }
+.hero { padding: 28px 0 8px; }
+h1 { font-size: clamp(1.75rem, 7vw, 2.5rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -.01em; }
+h2 { font-size: 1.25rem; margin: 28px 0 12px; }
+.lead { color: var(--leise); margin: 0 0 20px; }
+.klein { font-size: .875rem; color: var(--leise); }
+.karte { background: var(--karte); border: 1px solid var(--linie); border-radius: var(--radius); padding: 16px; box-shadow: 0 2px 12px rgba(60,40,20,.06); }
+.felder { display: grid; gap: 12px; margin-bottom: 14px; }
+@media (min-width: 560px) { .felder { grid-template-columns: 1fr 1fr; } }
+label { display: block; font-weight: 700; font-size: .9rem; }
+.optional { font-weight: 400; color: var(--leise); }
+input {
+  display: block; width: 100%; margin-top: 6px; padding: 12px 14px; font: inherit; font-size: 1.05rem;
+  color: var(--text); background: var(--bg); border: 2px solid var(--linie); border-radius: 12px;
+}
+input:focus { outline: none; border-color: var(--akzent); }
+.knopf {
+  appearance: none; border: 0; cursor: pointer; width: 100%; padding: 14px 18px; font: inherit; font-weight: 800;
+  color: #fff; background: var(--akzent); border-radius: 12px; min-height: 48px;
+}
+.knopf:hover { background: var(--akzent-dunkel); }
+.knopf:focus-visible, .weg:focus-visible, .aufdecken:focus-visible, a:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
+.knopf-hell { background: var(--karte); color: var(--text); border: 2px solid var(--linie); margin-top: 16px; }
+.knopf-hell:hover { background: var(--bg); border-color: var(--akzent); }
+.fehler { color: var(--rot); margin: 10px 0 0; font-weight: 600; }
+
+.ergebnis { margin-top: 24px; }
+.ampel { border-radius: var(--radius); padding: 16px 18px; color: #fff; }
+.ampel h2 { margin: 0 0 4px; font-size: 1.3rem; }
+.ampel p { margin: 0; }
+.ampel-rot { background: var(--rot); } .ampel-gelb { background: var(--gelb); color: #2b2622; } .ampel-gruen { background: var(--gruen); }
+.gruppe { margin-top: 24px; }
+.gruppe > h3 { font-size: 1rem; margin: 0 0 4px; }
+.gruppe > p { margin: 0 0 10px; color: var(--leise); font-size: .9rem; }
+.liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.treffer { background: var(--karte); border: 1px solid var(--linie); border-radius: 14px; padding: 12px 14px; }
+.treffer-kopf { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.wort { font-weight: 800; font-size: 1.15rem; letter-spacing: .04em; word-break: break-word; }
+.meta { color: var(--leise); font-size: .85rem; margin-top: 2px; }
+.stufe { white-space: nowrap; font-size: .8rem; font-weight: 700; color: var(--leise); }
+.punkte { letter-spacing: 2px; color: var(--rot); }
+.aufdecken { appearance: none; cursor: pointer; font: inherit; font-size: .85rem; font-weight: 700; padding: 8px 12px; min-height: 40px; color: var(--akzent-dunkel); background: transparent; border: 2px solid var(--akzent); border-radius: 10px; white-space: nowrap; }
+.kommentar { margin: 8px 0 0; font-size: .92rem; }
+.hinweis { background: var(--karte); border-left: 4px solid var(--gelb); border-radius: 8px; padding: 10px 14px; }
+
+.wege-raster { display: grid; gap: 10px; }
+@media (min-width: 560px) { .wege-raster { grid-template-columns: repeat(3, 1fr); } }
+.weg { appearance: none; cursor: pointer; text-align: left; font: inherit; color: var(--text); background: var(--karte); border: 2px solid var(--linie); border-radius: 14px; padding: 14px; display: grid; gap: 4px; }
+.weg:hover:not(:disabled) { border-color: var(--akzent); }
+.weg span { color: var(--leise); font-size: .85rem; }
+.weg-bald { opacity: .6; cursor: not-allowed; }
+.fuss { padding-top: 40px; padding-bottom: 32px; }
+.fuss a { color: var(--leise); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+.chip { display: inline-block; padding: 8px 14px; background: var(--karte); border: 1px solid var(--linie); border-radius: 999px; color: var(--text); text-decoration: none; font-size: .95rem; }
+.chip:hover { border-color: var(--akzent); }
+.widget-titel { margin: 0 0 12px; font-weight: 800; }
+.text p { margin: 0 0 14px; }

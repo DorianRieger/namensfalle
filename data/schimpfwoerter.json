@@ -1,0 +1,2077 @@
+[
+ {
+  "wort": "fett",
+  "form_e": "fette",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Der Klassiker auf jedem Schulhof – leider.",
+  "keys_override": null
+ },
+ {
+  "wort": "dick",
+  "form_e": "dicke",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Körperspott tut weh und kommt trotzdem ständig vor.",
+  "keys_override": null
+ },
+ {
+  "wort": "doof",
+  "form_e": "doofe",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Kindersprache pur: meist nicht böse gemeint, aber trotzdem nervig.",
+  "keys_override": null
+ },
+ {
+  "wort": "dumm",
+  "form_e": "dumme",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Trifft genau da, wo Kinder am empfindlichsten sind.",
+  "keys_override": null
+ },
+ {
+  "wort": "blöd",
+  "form_e": "blöde",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Ein Allerweltswort, das sich auf vieles reimt.",
+  "keys_override": null
+ },
+ {
+  "wort": "faul",
+  "form_e": "faule",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Steht weit oben, weil es sich auf so viele Namen reimt.",
+  "keys_override": null
+ },
+ {
+  "wort": "krumm",
+  "form_e": "krumme",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "hässlich",
+  "form_e": "hässliche",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Das tut weh, auch wenn es nur ein Reim ist.",
+  "keys_override": null
+ },
+ {
+  "wort": "eklig",
+  "form_e": "eklige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Wird gern lang gezogen gerufen, so richtig mit „ekliiig“.",
+  "keys_override": null
+ },
+ {
+  "wort": "fies",
+  "form_e": "fiese",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Klingt weich, kann aber trotzdem verletzen.",
+  "keys_override": null
+ },
+ {
+  "wort": "gemein",
+  "form_e": "gemeine",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Ein Wort, das Kinder schnell zurückgeben.",
+  "keys_override": null
+ },
+ {
+  "wort": "frech",
+  "form_e": "freche",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Meist eher neckisch als böse.",
+  "keys_override": null
+ },
+ {
+  "wort": "mies",
+  "form_e": "miese",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Kurz, knapp und leicht zu rufen.",
+  "keys_override": null
+ },
+ {
+  "wort": "schlimm",
+  "form_e": "schlimme",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "plump",
+  "form_e": "plumpe",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Ein Körperwort, das gern gegen Kinder gerichtet wird.",
+  "keys_override": null
+ },
+ {
+  "wort": "peinlich",
+  "form_e": "peinliche",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Peinlich ist für Kinder ein ziemlich großes Wort.",
+  "keys_override": null
+ },
+ {
+  "wort": "lächerlich",
+  "form_e": "lächerliche",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Trifft vor allem, wenn man sich ohnehin unsicher fühlt.",
+  "keys_override": null
+ },
+ {
+  "wort": "armselig",
+  "form_e": "armselige",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "dreckig",
+  "form_e": "dreckige",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Wird gern gerufen, wenn jemand vom Spielplatz kommt.",
+  "keys_override": null
+ },
+ {
+  "wort": "schmutzig",
+  "form_e": "schmutzige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "ranzig",
+  "form_e": "ranzige",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "bescheuert",
+  "form_e": "bescheuerte",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Ein beliebtes Allzweckwort unter Jugendlichen.",
+  "keys_override": null
+ },
+ {
+  "wort": "komisch",
+  "form_e": "komische",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "seltsam",
+  "form_e": "seltsame",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "bleich",
+  "form_e": "bleiche",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "schlaff",
+  "form_e": "schlaffe",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "träge",
+  "form_e": "träge",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "geizig",
+  "form_e": "geizige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "gierig",
+  "form_e": "gierige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "dreist",
+  "form_e": "dreiste",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "stur",
+  "form_e": "sture",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "kahl",
+  "form_e": "kahle",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Meist ein Scherz, der später kaum noch auffällt.",
+  "keys_override": null
+ },
+ {
+  "wort": "pickelig",
+  "form_e": "pickelige",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Pickel-Spott kommt spätestens in der Pubertät.",
+  "keys_override": null
+ },
+ {
+  "wort": "stinkig",
+  "form_e": "stinkige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Kinder lieben alles, was nach Gestank klingt.",
+  "keys_override": null
+ },
+ {
+  "wort": "fettig",
+  "form_e": "fettige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "schmierig",
+  "form_e": "schmierige",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "feige",
+  "form_e": "feige",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Wird oft gerufen, wenn sich jemand nicht traut.",
+  "keys_override": null
+ },
+ {
+  "wort": "mickrig",
+  "form_e": "mickrige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "lausig",
+  "form_e": "lausige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "bekloppt",
+  "form_e": "bekloppte",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "behämmert",
+  "form_e": "behämmerte",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "dämlich",
+  "form_e": "dämliche",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "dusselig",
+  "form_e": "dusselige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "schusselig",
+  "form_e": "schusselige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "winzig",
+  "form_e": "winzige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "langweilig",
+  "form_e": "langweilige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "nervig",
+  "form_e": "nervige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "dürr",
+  "form_e": "dürre",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Körperspott gibt es in beide Richtungen, nicht nur bei dick.",
+  "keys_override": null
+ },
+ {
+  "wort": "mager",
+  "form_e": "magere",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "schief",
+  "form_e": "schiefe",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "blass",
+  "form_e": "blasse",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "patzig",
+  "form_e": "patzige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "zickig",
+  "form_e": "zickige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Trifft meist Mädchen, auch wenn es gar nicht gemeint ist.",
+  "keys_override": null
+ },
+ {
+  "wort": "eingebildet",
+  "form_e": "eingebildete",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": "Wird gern gerufen, wenn jemand gut in etwas ist.",
+  "keys_override": null
+ },
+ {
+  "wort": "arrogant",
+  "form_e": "arrogante",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "verwöhnt",
+  "form_e": "verwöhnte",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "schleimig",
+  "form_e": "schleimige",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "stinkfaul",
+  "form_e": "stinkfaule",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": "Eine verstärkte Variante, die gern im Sportunterricht fällt.",
+  "keys_override": null
+ },
+ {
+  "wort": "nutzlos",
+  "form_e": "nutzlose",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "widerlich",
+  "form_e": "widerliche",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "grässlich",
+  "form_e": "grässliche",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "scheußlich",
+  "form_e": "scheußliche",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "erbärmlich",
+  "form_e": "erbärmliche",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "hohl",
+  "form_e": "hohle",
+  "art": "adjektiv",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "platt",
+  "form_e": "platte",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "gruselig",
+  "form_e": "gruselige",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "wirr",
+  "form_e": "wirre",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "Sau",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Schulhof-Klassiker, den fast jedes Kind schon einmal gehört hat.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Kuh",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Kurz, gemein und leicht zu rufen.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Ziege",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Tierschimpfwort, das man sich leicht merkt.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Zicke",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Trifft oft Mädchen, und das wissen Kinder ganz genau.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Gans",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Altmodisch, aber auf dem Pausenhof immer noch im Umlauf.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Pute",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Klingt harmlos, wird aber gern als Spott benutzt.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Ente",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Esel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Tierschimpfwort aus dem Bilderbuch, das trotzdem ankommt.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schwein",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Der Allrounder unter den Tierschimpfwörtern.",
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Ratte",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Klingt härter, als es meistens gemeint ist.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Made",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Kurz, eklig und leicht zu reimen.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Laus",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Kurz, einsilbig und perfekt zum Rufen.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Wurm",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schaf",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Affe",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Meist nicht böse gemeint, aber Kinder merken sich so etwas.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Hund",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schlange",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Kröte",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Hyäne",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Geier",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Hammel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Ochse",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Rindvieh",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Pavian",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Elefant",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Walross",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Nilpferd",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Trampeltier",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Kakerlake",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Schnecke",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Stinktier",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Zecke",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Floh",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Wanze",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Angsthase",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Köter",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Töle",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Mistvieh",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Dackel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Gurke",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Fratze",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Wort, das gern gerufen wird, wenn jemand Grimassen schneidet.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Feigling",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Wird gern gerufen, wenn sich jemand nicht traut.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Memme",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Klingt altmodisch, wirkt aber trotzdem.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Waschlappen",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Jammerlappen",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Heulsuse",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Trifft Kinder, die ohnehin schon traurig sind.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Petze",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Hört man schon in der Grundschule.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Streber",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Hört man schon in der Grundschule.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Besserwisser",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Klugscheißer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Angeber",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Meist eher neckisch gemeint.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Prahlhans",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Nervensäge",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Dreckspatz",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Faulpelz",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schlafmütze",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Trantüte",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Tollpatsch",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Tolpatsch",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Trampel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Trifft oft Kinder, die ohnehin ungelenk sind.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Tölpel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Dussel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Dödel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Depp",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Klingt harmlos, ist aber ein beliebtes Schimpfwort.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Trottel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Klassiker, der sich auf viele Namen reimt.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Idiot",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Klassiker, der in jeder Altersstufe vorkommt.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Dummkopf",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Altmodisch, aber immer noch im Umlauf.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Blödmann",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Kommt oft schon im Kindergarten vor.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schwachkopf",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Vollpfosten",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Hohlkopf",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Dickschädel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Knalltüte",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Spinner",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Wird oft benutzt, wenn jemand anders ist als die anderen.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Pfeife",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Wort aus dem Sport, das schnell im Alltag landet.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Niete",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Trifft Kinder, die sich ohnehin schwer tun.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Null",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Flasche",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Kommt oft im Sportunterricht vor.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Versager",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Heftig, weil es das Selbstwertgefühl trifft.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Lappen",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Lusche",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Honk",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Klingt lustig und wird oft nicht ernst gemeint.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Heini",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Hampelmann",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Kasper",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Clown",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Narr",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schnösel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Fatzke",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Rotznase",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Rotz",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Pickelgesicht",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Warze",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Brillenschlange",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Nerd",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Mal als Spott gemeint, mal als Kompliment.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Fettsack",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Körperspott kann richtig wehtun.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Pummel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Körperspott kann richtig wehtun.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Kloß",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Knödel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Kürbis",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Speckschwarte",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Mehlsack",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Sack",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Mistkerl",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Mistkäfer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Miststück",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Biest",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Klingt nach Märchen, kann aber trotzdem verletzen.",
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Stinker",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Pups",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": "Kinder lieben Pups-Humor, und Namen sind ein leichtes Ziel.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Furz",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Kinder lieben Pups-Humor, und Namen sind ein leichtes Ziel.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Kacke",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Klassischer Klo-Humor, der Kindern ewig gefällt.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Scheiße",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": "Heftig, aber auf dem Pausenhof täglich zu hören.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Mist",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Dreck",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Einfach zu rufen und leicht zu reimen.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Mief",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Arsch",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": "Heftig, aber auf dem Pausenhof täglich zu hören.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Arschloch",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": "Das Schlimmste aus dem Alltag, mit dem Kinder früh in Berührung kommen.",
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Kotze",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Rülps",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Rülpser",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Käsefuß",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Stinkbombe",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Hirni",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Kotzbrocken",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schleimer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schleimbeutel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Lügner",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Zimtzicke",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Hexe",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Märchenwort, das Kinder gern benutzen.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Giftnudel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Tussi",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Kommt eher bei Jugendlichen vor.",
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Schnepfe",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Kratzbürste",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Mauerblümchen",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Grufti",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Windbeutel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schaumschläger",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schreihals",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Plappermaul",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Quasselstrippe",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Dummschwätzer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schwätzer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Wicht",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Balg",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Göre",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Rotzlöffel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Lümmel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Flegel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Rüpel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Raufbold",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Rowdy",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Hohlbirne",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Birne",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Dösbaddel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Döskopp",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Lauch",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": "Ein Wort der Jugendsprache, das ständig neu erfunden wird.",
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Banause",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Kuhfladen",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Tropf",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Pappnase",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Schnarchnase",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Heulboje",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Schlaffi",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Schisser",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Giftspritze",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Stinkstiefel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Sauhund",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Saukerl",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Drecksau",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Dreckskerl",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Drecksack",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ }
+]
