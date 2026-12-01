@@ -2280,5 +2280,237 @@
   "kommentar": null,
   "keys_override": null,
   "genus": "m"
+ },
+ {
+  "wort": "Opfer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "n"
+ },
+ {
+  "wort": "Noob",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Loser",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Chud",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Bop",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Simp",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Larper",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Unc",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Poser",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Hater",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Bastard",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Hurensohn",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Penner",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Pommespanzer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Flitzpiepe",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Knallkopp",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Spaßbremse",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Schlaftablette",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Yarak",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Orospu",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Sharmuta",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Suka",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Zebi",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Vollidiot",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "cringe",
+  "form_e": "cringe",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
+ },
+ {
+  "wort": "fake",
+  "form_e": "fake",
+  "art": "adjektiv",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null
  }
 ]
