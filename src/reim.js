@@ -53,16 +53,26 @@
     return w;
   }
 
+  // Unreiner Reim: Endkonsonanten, die sich ähnlich anhören, gelten als gleich
+  // (p/t/k/b/d/g -> T, s/z -> S, m/n -> N). Beispiele: Kipp ~ Shit, Gans ~ Schwanz.
+  function unrein(k1) {
+    var m = /^([^aeiouöüAWY]*[aeiouöüAWY]+)(.*)$/.exec(k1 || '');
+    if (!m) return k1;
+    var rest = m[2].replace(/[ptkbdg]/g, 'T').replace(/[sz]/g, 'S').replace(/[mn]/g, 'N');
+    return m[1] + rest;
+  }
+
   function keys(norm) {
     var idx = [];
     for (var i = 0; i < norm.length; i++) {
       if (KERNE.indexOf(norm.charAt(i)) !== -1) idx.push(i);
     }
     if (idx.length === 0) {
-      return { k1: norm, k2: null, einsilbig: false, kerne: 0 };
+      return { k1: norm, k1u: norm, k2: null, einsilbig: false, kerne: 0 };
     }
     return {
       k1: norm.slice(idx[idx.length - 1]),
+      k1u: unrein(norm.slice(idx[idx.length - 1])),
       k2: idx.length >= 2 ? norm.slice(idx[idx.length - 2]) : null,
       einsilbig: idx.length === 1,
       kerne: idx.length
@@ -73,7 +83,10 @@
     if (!a.kerne || !b.kerne) return null;
     if (a.einsilbig && b.einsilbig && a.k1 === b.k1) return 'voll';
     if (!a.einsilbig && !b.einsilbig && a.k2 === b.k2) return 'voll';
+    // Halbreim nur bei gleicher Silbenzahl (sonst: "Thomas" ~ "Blass" – klingt nicht wie ein Reim)
+    if (a.kerne !== b.kerne) return null;
     if (a.k1 === b.k1 && a.k1.length >= 2 && STOPP_HALBREIM.indexOf(a.k1) === -1) return 'halb';
+    if (a.k1u === b.k1u && a.k1u && a.k1u.length >= 2 && STOPP_HALBREIM.indexOf(a.k1) === -1) return 'halb';
     return null;
   }
 
@@ -90,7 +103,7 @@
           cands.push({
             via: 'wort',
             keys: {
-              k1: k.k1, k2: k.k2 == null ? null : k.k2,
+              k1: k.k1, k1u: unrein(k.k1), k2: k.k2 == null ? null : k.k2,
               einsilbig: !!k.einsilbig, kerne: k.einsilbig ? 1 : 2
             }
           });
