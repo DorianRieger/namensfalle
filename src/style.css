@@ -1,89 +1,124 @@
+/* Namensfalle – Gestaltung
+   Leitidee: Das Namensschild ("Hallo, ich heiße"). Eine Stelle ist laut (das Schild),
+   alles andere bleibt ruhig: Zeilen statt Kartenwand, Schweregrad als Pegel. Nur Systemschriften. */
 :root {
-  --bg: #fbf6ee;
-  --karte: #ffffff;
-  --text: #2b2622;
-  --leise: #6b625a;
-  --linie: #eadfce;
-  --akzent: #d9633b;
-  --akzent-dunkel: #b84d29;
-  --gruen: #3f8f6b;
-  --gelb: #d99a1c;
-  --rot: #c9402f;
-  --radius: 16px;
+  --bg: #f2f5f4;
+  --flaeche: #ffffff;
+  --text: #1c2a31;
+  --leise: #5a6a72;
+  --linie: #d3dcdf;
+  --petrol: #17545f;
+  --petrol-text: #ffffff;
+  --warn: #cf4a3b;
+  --warn-text: #ffffff;
+  --gelb: #e3a21a;
+  --gelb-text: #241a00;
+  --gruen: #2c7a58;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1f1b18; --karte: #2a2521; --text: #f3ece3; --leise: #b3a799;
-    --linie: #3d352e; --akzent: #ee7a52; --akzent-dunkel: #ff9068;
+    --bg: #11191d;
+    --flaeche: #19242a;
+    --text: #e7eef0;
+    --leise: #9fb0b7;
+    --linie: #2c3a41;
+    --petrol: #2f8a99;
+    --warn: #e0604f;
+    --gelb: #e0a526;
+    --gruen: #4aa57d;
   }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0; background: var(--bg); color: var(--text);
-  font: 17px/1.55 ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-}
-main, .kopf, .fuss { width: 100%; max-width: 680px; margin: 0 auto; padding: 0 16px; }
-.kopf { padding-top: 16px; }
-.logo { color: var(--text); text-decoration: none; font-weight: 800; font-size: 1.15rem; letter-spacing: .01em; }
-.hero { padding: 28px 0 8px; }
-h1 { font-size: clamp(1.75rem, 7vw, 2.5rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -.01em; }
-h2 { font-size: 1.25rem; margin: 28px 0 12px; }
-.lead { color: var(--leise); margin: 0 0 20px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--sans); }
+main, .kopf, .fuss { width: 100%; max-width: 640px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--petrol); }
+:focus-visible { outline: 3px solid var(--petrol); outline-offset: 2px; }
+
+.kopf { padding-top: 20px; }
+.logo { color: var(--text); text-decoration: none; font: 700 1.2rem var(--serif); }
+
+.hero { padding: 32px 0 8px; }
+h1 { font: 700 clamp(2rem, 8vw, 2.9rem)/1.1 var(--serif); letter-spacing: -.015em; margin: 0 0 14px; text-wrap: balance; }
+h2 { font: 700 1.35rem/1.25 var(--serif); margin: 36px 0 10px; }
+h3 { font: 700 1.05rem var(--sans); margin: 0 0 2px; }
+.lead { color: var(--leise); margin: 0 0 26px; max-width: 34em; }
 .klein { font-size: .875rem; color: var(--leise); }
-.karte { background: var(--karte); border: 1px solid var(--linie); border-radius: var(--radius); padding: 16px; box-shadow: 0 2px 12px rgba(60,40,20,.06); }
-.felder { display: grid; gap: 12px; margin-bottom: 14px; }
-@media (min-width: 560px) { .felder { grid-template-columns: 1fr 1fr; } }
-label { display: block; font-weight: 700; font-size: .9rem; }
-.optional { font-weight: 400; color: var(--leise); }
+.text p { max-width: 36em; margin: 0 0 16px; }
+
+/* ---------- Namensschild ---------- */
+.schild { background: var(--flaeche); border: 2px solid var(--petrol); border-radius: 14px; overflow: hidden; }
+.schild-kopf { background: var(--petrol); color: var(--petrol-text); padding: 10px 20px; font: 700 1.15rem var(--serif); }
+.schild-felder { padding: 14px 20px 6px; display: grid; gap: 14px; }
+@media (min-width: 560px) { .schild-felder { grid-template-columns: 1fr 1fr; gap: 20px; } }
+label { display: block; font-size: .85rem; font-weight: 600; color: var(--leise); }
+.optional { font-weight: 400; }
 input {
-  display: block; width: 100%; margin-top: 6px; padding: 12px 14px; font: inherit; font-size: 1.05rem;
-  color: var(--text); background: var(--bg); border: 2px solid var(--linie); border-radius: 12px;
+  display: block; width: 100%; margin-top: 2px; padding: 6px 0 8px; background: transparent; color: var(--text);
+  font: 600 1.7rem/1.2 var(--serif); border: 0; border-bottom: 2px solid var(--linie); border-radius: 0;
 }
-input:focus { outline: none; border-color: var(--akzent); }
+input::placeholder { color: var(--linie); font-weight: 400; }
+input:focus { outline: none; border-bottom-color: var(--petrol); }
 .knopf {
-  appearance: none; border: 0; cursor: pointer; width: 100%; padding: 14px 18px; font: inherit; font-weight: 800;
-  color: #fff; background: var(--akzent); border-radius: 12px; min-height: 48px;
+  appearance: none; border: 0; cursor: pointer; display: block; width: calc(100% - 40px); margin: 14px 20px 20px;
+  padding: 14px 18px; min-height: 50px; font: 700 1.05rem var(--sans); color: var(--petrol-text); background: var(--text);
+  border-radius: 10px;
 }
-.knopf:hover { background: var(--akzent-dunkel); }
-.knopf:focus-visible, .weg:focus-visible, .aufdecken:focus-visible, a:focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
-.knopf-hell { background: var(--karte); color: var(--text); border: 2px solid var(--linie); margin-top: 16px; }
-.knopf-hell:hover { background: var(--bg); border-color: var(--akzent); }
-.fehler { color: var(--rot); margin: 10px 0 0; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .knopf { color: #11191d; } }
+.knopf:hover { background: var(--petrol); color: #fff; }
+.knopf-hell { background: transparent; color: var(--text); border: 2px solid var(--linie); width: 100%; margin: 20px 0 0; }
+.knopf-hell:hover { background: transparent; color: var(--petrol); border-color: var(--petrol); }
+.fehler { color: var(--warn); margin: -6px 20px 16px; font-weight: 600; }
 
-.ergebnis { margin-top: 24px; }
-.ampel { border-radius: var(--radius); padding: 16px 18px; color: #fff; }
-.ampel h2 { margin: 0 0 4px; font-size: 1.3rem; }
+/* ---------- Ergebnis ---------- */
+.ergebnis { margin-top: 28px; }
+.ampel { border-radius: 14px; padding: 18px 20px; color: var(--petrol-text); }
+.ampel h2 { margin: 0 0 4px; font-size: 1.45rem; }
 .ampel p { margin: 0; }
-.ampel-rot { background: var(--rot); } .ampel-gelb { background: var(--gelb); color: #2b2622; } .ampel-gruen { background: var(--gruen); }
-.gruppe { margin-top: 24px; }
-.gruppe > h3 { font-size: 1rem; margin: 0 0 4px; }
-.gruppe > p { margin: 0 0 10px; color: var(--leise); font-size: .9rem; }
-.liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.treffer { background: var(--karte); border: 1px solid var(--linie); border-radius: 14px; padding: 12px 14px; }
-.treffer-kopf { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.wort { font-weight: 800; font-size: 1.15rem; letter-spacing: .04em; word-break: break-word; }
-.meta { color: var(--leise); font-size: .85rem; margin-top: 2px; }
-.stufe { white-space: nowrap; font-size: .8rem; font-weight: 700; color: var(--leise); }
-.punkte { letter-spacing: 2px; color: var(--rot); }
-.aufdecken { appearance: none; cursor: pointer; font: inherit; font-size: .85rem; font-weight: 700; padding: 8px 12px; min-height: 40px; color: var(--akzent-dunkel); background: transparent; border: 2px solid var(--akzent); border-radius: 10px; white-space: nowrap; }
-.kommentar { margin: 8px 0 0; font-size: .92rem; }
-.hinweis { background: var(--karte); border-left: 4px solid var(--gelb); border-radius: 8px; padding: 10px 14px; }
+.ampel-rot { background: var(--warn); color: var(--warn-text); }
+.ampel-gelb { background: var(--gelb); color: var(--gelb-text); }
+.ampel-gruen { background: var(--gruen); color: #fff; }
 
-.wege-raster { display: grid; gap: 10px; }
-@media (min-width: 560px) { .wege-raster { grid-template-columns: repeat(3, 1fr); } }
-.weg { appearance: none; cursor: pointer; text-align: left; font: inherit; color: var(--text); background: var(--karte); border: 2px solid var(--linie); border-radius: 14px; padding: 14px; display: grid; gap: 4px; }
-.weg:hover:not(:disabled) { border-color: var(--akzent); }
-.weg span { color: var(--leise); font-size: .85rem; }
-.weg-bald { opacity: .6; cursor: not-allowed; }
-.fuss { padding-top: 40px; padding-bottom: 32px; }
-.fuss a { color: var(--leise); }
+.gruppe { margin-top: 32px; }
+.gruppe > p { margin: 0 0 6px; color: var(--leise); font-size: .92rem; max-width: 34em; }
+.liste { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linie); }
+.treffer { padding: 14px 0; border-bottom: 1px solid var(--linie); }
+.treffer-kopf { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.wort { font: 700 1.6rem/1.2 var(--serif); word-break: break-word; }
+.meta { color: var(--leise); font-size: .88rem; margin-top: 2px; }
+.stufe { display: flex; align-items: center; gap: 8px; font-size: .82rem; color: var(--leise); white-space: nowrap; padding-top: 6px; }
+.pegel { display: inline-flex; gap: 3px; }
+.pegel i { width: 12px; height: 6px; border-radius: 2px; background: var(--linie); }
+.pegel-1 i:nth-child(-n+1), .pegel-2 i:nth-child(-n+2), .pegel-3 i:nth-child(-n+3) { background: var(--warn); }
+.aufdecken {
+  appearance: none; cursor: pointer; background: none; border: 0; padding: 6px 0 0; font: 600 .9rem var(--sans);
+  color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; min-height: 36px;
+}
+.rechts { display: grid; justify-items: end; }
+.kommentar { margin: 8px 0 0; font-size: .95rem; max-width: 34em; }
+.mehr { margin: 6px 0 0; font-size: .92rem; }
+.mehr a { margin-right: 14px; }
+.treffer-hinweis { border-left: 4px solid var(--warn); padding-left: 14px; }
+.treffer-hinweis .wort { font: 600 1.05rem/1.4 var(--sans); }
+.hinweis { padding: 14px 0 14px 14px; border-bottom: 1px solid var(--linie); border-left: 4px solid var(--gelb); }
+
+/* ---------- Wege am Ende ---------- */
+.wege h2 { margin-top: 40px; }
+.wege-raster { border-top: 1px solid var(--linie); }
+.weg {
+  appearance: none; cursor: pointer; display: block; width: 100%; text-align: left; background: none; border: 0;
+  border-bottom: 1px solid var(--linie); padding: 14px 0; color: var(--text); font: inherit;
+}
+.weg strong { display: block; font: 700 1.1rem var(--serif); }
+.weg span { color: var(--leise); font-size: .9rem; }
+.weg:hover:not(:disabled) strong { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+.weg-bald { opacity: .55; cursor: not-allowed; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
-.chip { display: inline-block; padding: 8px 14px; background: var(--karte); border: 1px solid var(--linie); border-radius: 999px; color: var(--text); text-decoration: none; font-size: .95rem; }
-.chip:hover { border-color: var(--akzent); }
-.widget-titel { margin: 0 0 12px; font-weight: 800; }
-.text p { margin: 0 0 14px; }
+.chip { display: inline-block; padding: 6px 14px; border: 1px solid var(--linie); border-radius: 999px; color: var(--text); text-decoration: none; font-size: .95rem; background: var(--flaeche); }
+.chip:hover { border-color: var(--petrol); color: var(--petrol); }
 
-.treffer-hinweis { border-left: 4px solid var(--rot); }
-.treffer-hinweis .wort { font-size: 1rem; letter-spacing: 0; }
+.fuss { padding-top: 48px; padding-bottom: 36px; }
+.fuss a { color: var(--leise); }

@@ -10,7 +10,7 @@
 </head>
 <body data-auto="{{AUTO}}" data-name="{{NAME_RAW}}">
 <header class="kopf">
-  <a class="logo" href="/" aria-label="{{NAME}} – Startseite"><span class="logo-fall" aria-hidden="true">🪤</span> {{NAME}}</a>
+  <a class="logo" href="/" aria-label="{{NAME}} – Startseite">{{NAME}}</a>
 </header>
 
 <main>
@@ -18,9 +18,9 @@
     <h1>{{H1}}</h1>
     <p class="lead">{{INTRO}}</p>
 
-    <form id="formular" class="karte" autocomplete="off" novalidate>
-      <p class="widget-titel">{{WIDGET_TITLE}}</p>
-      <div class="felder">
+    <form id="formular" class="schild" autocomplete="off" novalidate>
+      <div class="schild-kopf">{{WIDGET_TITLE}}</div>
+      <div class="schild-felder">
         <label>Vorname
           <input id="vorname" name="vorname" type="text" maxlength="30" value="{{VORNAME_VALUE}}" autocapitalize="words">
         </label>
@@ -50,8 +50,8 @@
 </main>
 
 <footer class="fuss">
-  <p class="klein">Eine Orientierungshilfe, kein Urteil: Kinder sind kreativer als jede Liste. Deine Eingaben bleiben in deinem Browser und werden weder gespeichert noch gesendet.</p>
-  <nav class="klein"><a href="/namen/">Alle Vornamen</a> · <a href="/nachnamen/">Alle Nachnamen</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/ueber/">Über {{NAME}}</a></nav>
+  <p class="klein">Eine Orientierungshilfe, kein Urteil: Menschen sind erfinderischer als jede Liste. Deine Eingaben bleiben in deinem Browser und werden weder gespeichert noch gesendet.</p>
+  <nav class="klein"><a href="/namen/">Alle Vornamen</a> · <a href="/nachnamen/">Alle Nachnamen</a> · <a href="/woerter/">Wörter erklärt</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/ueber/">Über {{NAME}}</a></nav>
 </footer>
 
 <script src="/reim.js"></script>

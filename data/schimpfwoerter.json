@@ -956,7 +956,9 @@
   "stufe": 1,
   "kommentar": "Hört man schon in der Grundschule.",
   "keys_override": null,
-  "genus": "f"
+  "genus": "f",
+  "slug": "petze",
+  "erklaerung": "Jemand, der andere bei Erwachsenen verrät. Ein Klassiker unter Kindern."
  },
  {
   "wort": "Streber",
@@ -965,7 +967,9 @@
   "stufe": 1,
   "kommentar": "Hört man schon in der Grundschule.",
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "streber",
+  "erklaerung": "Abwertend für Schülerinnen und Schüler, die sich besonders anstrengen, um bei Lehrkräften gut anzukommen."
  },
  {
   "wort": "Besserwisser",
@@ -1766,7 +1770,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "schaumschlaeger",
+  "erklaerung": "Jemand, der großspurig redet, aber wenig leistet."
  },
  {
   "wort": "Schreihals",
@@ -1937,7 +1943,9 @@
   "stufe": 2,
   "kommentar": "Ein Wort der Jugendsprache, das ständig neu erfunden wird.",
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "lauch",
+  "erklaerung": "Deutsches Schimpfwort für jemanden, den man schwach, schlaff oder unsportlich findet. Ähnlich wie „Schwächling“."
  },
  {
   "wort": "Banause",
@@ -2288,7 +2296,9 @@
   "stufe": 2,
   "kommentar": null,
   "keys_override": null,
-  "genus": "n"
+  "genus": "n",
+  "slug": "opfer",
+  "erklaerung": "Eines der häufigsten Schimpfwörter unter Jugendlichen. Gemeint ist: du bist schwach, lächerlich oder machst dich zum Gespött. Oft nicht wörtlich gemeint, verletzt aber trotzdem."
  },
  {
   "wort": "Noob",
@@ -2297,7 +2307,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "noob",
+  "erklaerung": "Kurzform von „Newbie“, also Anfänger. Wird vor allem in Videospielen benutzt und bedeutet abwertend: du bist schlecht darin."
  },
  {
   "wort": "Loser",
@@ -2306,7 +2318,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "loser",
+  "erklaerung": "Englisch für Verlierer. Abwertend für Menschen, die als erfolglos oder uncool gelten."
  },
  {
   "wort": "Chud",
@@ -2315,7 +2329,9 @@
   "stufe": 2,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "chud",
+  "erklaerung": "Englisches Internetwort ohne feste Bedeutung. Es wird als Beleidigung für Menschen benutzt, die man dumm, widerlich oder unangenehm findet, manchmal auch für Trolle im Netz."
  },
  {
   "wort": "Bop",
@@ -2324,7 +2340,9 @@
   "stufe": 2,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "bop",
+  "erklaerung": "Ursprünglich ein eingängiger Song. Im Netz wird das Wort auch abwertend gegen Mädchen und Frauen benutzt, denen man unterstellt, leicht zu haben zu sein. Das ist Mobbing und sollte ernst genommen werden."
  },
  {
   "wort": "Simp",
@@ -2333,7 +2351,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "simp",
+  "erklaerung": "Beleidigung für jemanden, der nach Meinung der Sprecher zu viel für die Aufmerksamkeit einer anderen Person tut, meist gegen Jungen und Männer gerichtet."
  },
  {
   "wort": "Larper",
@@ -2342,7 +2362,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "larper",
+  "erklaerung": "Kommt von LARP (Live Action Role Play, also Rollenspiel in Kostümen). Im Netz heißt „Larper“ jemand, der etwas vorspielt und so tut, als wäre er reicher, cooler oder erfahrener, als er ist. Ähnlich wie „Poser“."
  },
  {
   "wort": "Unc",
@@ -2351,7 +2373,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "unc",
+  "erklaerung": "Kurzform von „Uncle“, englisch für Onkel. Gemeint ist: alt, uncool und nicht mehr auf der Höhe."
  },
  {
   "wort": "Poser",
@@ -2360,7 +2384,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "poser",
+  "erklaerung": "Jemand, der angibt und nur so tut, als wäre er besonders, zum Beispiel beim Aussehen, Sport oder Geld."
  },
  {
   "wort": "Hater",
@@ -2369,7 +2395,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "hater",
+  "erklaerung": "Jemand, der andere im Netz ständig schlecht macht oder negativ kommentiert, oft ohne Grund."
  },
  {
   "wort": "Bastard",
@@ -2405,7 +2433,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "pommespanzer",
+  "erklaerung": "Spott für dicke Menschen, also Body-Shaming. Wird oft als Spaß verkauft, trifft aber."
  },
  {
   "wort": "Flitzpiepe",
@@ -2520,7 +2550,9 @@
   "stufe": 2,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "cuck",
+  "erklaerung": "Internetbeleidigung für Männer, denen Schwäche oder Unterwürfigkeit unterstellt wird. Kommt aus dem Englischen und taucht oft in politischen Streitereien auf."
  },
  {
   "wort": "Incel",
@@ -2529,7 +2561,9 @@
   "stufe": 2,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "incel",
+  "erklaerung": "Kurz für „involuntary celibate“, also ungewollt enthaltsam. Als Beleidigung gegen Männer gebraucht, die einsam oder frauenfeindlich wirken. Die Szene dahinter ist teils extrem."
  },
  {
   "wort": "Soyboy",
@@ -2538,7 +2572,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "soyboy",
+  "erklaerung": "Abwertend für Jungen und Männer, die als weich oder unmännlich gelten."
  },
  {
   "wort": "Normie",
@@ -2547,7 +2583,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "normie",
+  "erklaerung": "Abwertend für Menschen, die als angepasst und durchschnittlich gelten."
  },
  {
   "wort": "Boomer",
@@ -2556,7 +2594,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "boomer",
+  "erklaerung": "Abwertend für ältere Menschen, die als altmodisch gelten. Ursprünglich die Generation der Babyboomer."
  },
  {
   "wort": "Bozo",
@@ -2574,7 +2614,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "f"
+  "genus": "f",
+  "slug": "karen",
+  "erklaerung": "Spottname für Frauen, die als fordernd und uneinsichtig gelten. Stammt aus dem Netz und ist abwertend gemeint."
  },
  {
   "wort": "Wannabe",
@@ -2583,7 +2625,9 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null,
-  "genus": "m"
+  "genus": "m",
+  "slug": "wannabe",
+  "erklaerung": "Jemand, der unbedingt so sein will wie ein Vorbild und deshalb nachgeahmt wirkt."
  },
  {
   "wort": "Pussy",

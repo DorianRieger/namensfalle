@@ -26,8 +26,11 @@
     if (text != null) e.textContent = text;
     return e;
   }
-  function punkte(stufe) {
-    return new Array(stufe + 1).join('●') + new Array(4 - stufe).join('○');
+  function pegel(stufe) {
+    var p = el('span', 'pegel pegel-' + stufe);
+    p.setAttribute('aria-hidden', 'true');
+    for (var i = 0; i < 3; i++) p.appendChild(document.createElement('i'));
+    return p;
   }
   var STUFEN = { 1: 'ärgerlich', 2: 'fies', 3: 'richtig fies' };
 
@@ -46,7 +49,7 @@
       b.setAttribute('aria-pressed', offen ? 'true' : 'false');
       if (kommentarEl) kommentarEl.hidden = !offen;
     });
-    if (kommentarEl) { kommentarEl.textContent = kommentar || ''; kommentarEl.hidden = true; }
+    if (kommentarEl) kommentarEl.hidden = true;
     return b;
   }
 
@@ -57,26 +60,37 @@
     links.appendChild(el('div', 'wort', 'Eine diskriminierende Beleidigung. Aus Rücksicht nennen wir sie nicht.'));
     links.appendChild(el('div', 'meta', meta));
     var st = el('div', 'stufe');
-    st.appendChild(el('span', 'punkte', punkte(stufe)));
-    st.appendChild(document.createTextNode(' ' + STUFEN[stufe]));
+    st.appendChild(pegel(stufe));
+    st.appendChild(document.createTextNode(STUFEN[stufe]));
     kopf.appendChild(links);
     kopf.appendChild(st);
     li.appendChild(kopf);
     return li;
   }
 
-  function karte(klartext, meta, stufe, kommentar) {
+  // links: [{ slug, wort }] -> "Was heißt …?" zu eigenen Erklärseiten (nur bei harmlosen Wörtern vorhanden)
+  function karte(klartext, meta, stufe, kommentar, links) {
     var li = el('li', 'treffer');
     var kopf = el('div', 'treffer-kopf');
     var links = el('div');
     var wort = el('div', 'wort');
     links.appendChild(wort);
     links.appendChild(el('div', 'meta', meta));
-    var k = kommentar ? el('p', 'kommentar') : null;
-    var rechts = el('div');
+    var k = (kommentar || (links && links.length)) ? el('div', 'kommentar') : null;
+    if (k && kommentar) k.appendChild(el('p', null, kommentar));
+    if (k && links && links.length) {
+      var mehr = el('p', 'mehr');
+      links.forEach(function (l) {
+        var a = el('a', null, 'Was bedeutet „' + l.wort + '“?');
+        a.href = '/wort/' + l.slug + '/';
+        mehr.appendChild(a);
+      });
+      k.appendChild(mehr);
+    }
+    var rechts = el('div', 'rechts');
     var st = el('div', 'stufe');
-    st.appendChild(el('span', 'punkte', punkte(stufe)));
-    st.appendChild(document.createTextNode(' ' + STUFEN[stufe]));
+    st.appendChild(pegel(stufe));
+    st.appendChild(document.createTextNode(STUFEN[stufe]));
     rechts.appendChild(st);
     rechts.appendChild(aufdeckbar(wort, klartext, k, kommentar));
     kopf.appendChild(links);
@@ -97,8 +111,18 @@
     return g;
   }
 
+  function linksFuer(hits, ok) {
+    var out = [];
+    if (!ok) hits = hits.filter(function (h) { return h.eintrag && h.eintrag.art === 'nomen'; });
+    hits.forEach(function (h) {
+      var e = h.eintrag;
+      if (e && e.slug && !out.some(function (o) { return o.slug === e.slug; })) out.push({ slug: e.slug, wort: e.wort });
+    });
+    return out;
+  }
+
   var AMPEL = {
-    rot: ['ampel-rot', 'Autsch – hier lohnt sich ein zweiter Blick.', 'Da reimt sich etwas, das auf dem Schulhof gern gerufen wird.'],
+    rot: ['ampel-rot', 'Autsch, hier lohnt sich ein zweiter Blick.', 'Darauf reimt sich etwas, das gern als Spott benutzt wird.'],
     gelb: ['ampel-gelb', 'Nicht ganz ohne, aber kein Drama.', 'Ein paar Anklänge gibt es. Schau dir an, wie sehr dich das stört.'],
     gruen: ['ampel-gruen', 'Sieht gut aus.', 'Uns fällt nichts Gemeines ein. Ganz ausschließen können wir es nie.']
   };
@@ -117,15 +141,15 @@
     box.appendChild(banner);
 
     var kombis = r.kombis.slice(0, 5).map(function (k) {
-      return karte(k.text, '„' + (v + ' ' + n).trim() + '“ klingt wie …', k.stufe, k.nachname.kommentar || k.vorname.kommentar);
+      return karte(k.text, '„' + (v + ' ' + n).trim() + '“ klingt wie …', k.stufe, k.nachname.kommentar || k.vorname.kommentar, linksFuer([k.vorname, k.nachname], k.paar));
     });
     var voll = r.voll.slice(0, 8).map(function (h) {
       if (h.nur_hinweis) return hinweisKarte((h.teil === 'vorname' ? v : n) + ' reimt sich auf …', h.stufe);
-      return karte(h.anzeige, (h.teil === 'vorname' ? v : n) + ' reimt sich auf …', h.stufe, h.kommentar);
+      return karte(h.anzeige, (h.teil === 'vorname' ? v : n) + ' reimt sich auf …', h.stufe, h.kommentar, linksFuer([h], true));
     });
     var halb = r.halb.slice(0, 6).map(function (h) {
       if (h.nur_hinweis) return hinweisKarte((h.teil === 'vorname' ? v : n) + ' klingt ähnlich wie …', h.stufe);
-      return karte(h.anzeige, (h.teil === 'vorname' ? v : n) + ' klingt ähnlich wie …', h.stufe, h.kommentar);
+      return karte(h.anzeige, (h.teil === 'vorname' ? v : n) + ' klingt ähnlich wie …', h.stufe, h.kommentar, linksFuer([h], true));
     });
     var hin = r.hinweise.map(function (h) {
       var li = el('li', 'hinweis');
@@ -135,9 +159,9 @@
     });
 
     [
-      gruppe('Die Kombination', 'Vor- und Nachname zusammen. Das ist die Variante, die Kinder am liebsten finden.', kombis),
+      gruppe('Die Kombination', 'Vor- und Nachname zusammen. So entstehen Spottnamen am leichtesten.', kombis),
       gruppe('Reimt sich', 'Einzelne Namen, die sich fast eins zu eins reimen.', voll),
-      gruppe('Klingt ähnlich', 'Weniger sicher, aber manche Kinder sind da sehr einfallsreich.', halb),
+      gruppe('Klingt ähnlich', 'Weniger sicher, aber Menschen sind erfinderisch.', halb),
       gruppe('Zum Wissen', 'Kein Reim, aber gut zu wissen.', hin)
     ].forEach(function (g) { if (g) box.appendChild(g); });
 
@@ -165,7 +189,7 @@
   function teilen() {
     var url = location.href;
     var titel = 'Namensfalle';
-    var text = 'Ich habe ' + ((letzte && (letzte.v + ' ' + letzte.n).trim()) || 'einen Namen') + ' bei der Namensfalle geprüft.' + (letzte && letzte.top ? ' Der Schulhof würde vielleicht sagen: ' + letzte.top : '');
+    var text = 'Ich habe ' + ((letzte && (letzte.v + ' ' + letzte.n).trim()) || 'einen Namen') + ' bei der Namensfalle geprüft.' + (letzte && letzte.top ? ' Der Spott würde vielleicht lauten: ' + letzte.top : '');
     var info = $('teilen-info');
     function meld(t) { info.textContent = t; info.hidden = false; }
     if (navigator.share) {

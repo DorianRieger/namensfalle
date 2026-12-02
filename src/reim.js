@@ -190,7 +190,22 @@
         });
       });
     });
+    // Doppelbeleidigung: zwei Nomen, die sich beide echt reimen (z. B. "Larper Schaumschläger")
+    vorHits.forEach(function (a) {
+      if (a.art !== 'nomen' || a.nur_hinweis || a.typ !== 'voll') return;
+      nachHits.forEach(function (b) {
+        if (b.art !== 'nomen' || b.nur_hinweis || b.typ !== 'voll') return;
+        if (a.wort === b.wort) return;
+        kombis.push({
+          text: kapital(a.wort) + ' ' + kapital(b.wort),
+          stufe: Math.max(a.stufe, b.stufe),
+          beideVoll: true, paar: true,
+          vorname: a, nachname: b
+        });
+      });
+    });
     kombis.sort(function (x, y) {
+      if (!!x.paar !== !!y.paar) return x.paar ? 1 : -1;
       if (x.beideVoll !== y.beideVoll) return x.beideVoll ? -1 : 1;
       if (y.stufe !== x.stufe) return y.stufe - x.stufe;
       // Gleichstand: Summe der Einzel-Schweregrade, dann alphabetisch

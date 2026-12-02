@@ -3,28 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{NAME}} – Prüf den Namen, bevor's der Schulhof tut</title>
+<title>{{NAME}} – {{CLAIM}}</title>
 <meta name="description" content="Finde heraus, ob sich Vor- und Nachname auf etwas Gemeines reimen – bevor es andere tun. Kostenlos, ohne Anmeldung, ohne Datenspeicherung.">
 {{HEAD_EXTRA}}
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header class="kopf">
-  <a class="logo" href="/" aria-label="{{NAME}} – Startseite"><span class="logo-fall" aria-hidden="true">🪤</span> {{NAME}}</a>
+  <a class="logo" href="/" aria-label="{{NAME}} – Startseite">{{NAME}}</a>
 </header>
 
 <main>
   <section class="hero">
     <h1>{{CLAIM}}</h1>
-    <p class="lead">Wir prüfen Vor- und Nachnamen auf Reime, die auf dem Pausenhof gern mal gerufen werden. Freundlich, ehrlich und ohne dass wir irgendetwas speichern.</p>
+    <p class="lead">Gib Vor- und Nachnamen ein. Wir zeigen, worauf sie sich reimen könnten, das Schlimmste zuerst. Ohne Anmeldung und ohne dass wir etwas speichern.</p>
 
-    <form id="formular" class="karte" autocomplete="off" novalidate>
-      <div class="felder">
+    <form id="formular" class="schild" autocomplete="off" novalidate>
+      <div class="schild-kopf">Hallo, ich heiße</div>
+      <div class="schild-felder">
         <label>Vorname
-          <input id="vorname" name="vorname" type="text" maxlength="30" placeholder="z. B. Jette" autocapitalize="words" required>
+          <input id="vorname" name="vorname" type="text" maxlength="30" placeholder="Jette" autocapitalize="words">
         </label>
         <label>Nachname <span class="optional">(optional)</span>
-          <input id="nachname" name="nachname" type="text" maxlength="30" placeholder="z. B. Rau" autocapitalize="words">
+          <input id="nachname" name="nachname" type="text" maxlength="30" placeholder="Rau" autocapitalize="words">
         </label>
       </div>
       <button id="pruefen" type="submit" class="knopf">Name prüfen</button>
@@ -47,8 +48,8 @@
 </main>
 
 <footer class="fuss">
-  <p class="klein">Eine Orientierungshilfe, kein Urteil: Kinder sind kreativer als jede Liste. Deine Eingaben bleiben in deinem Browser und werden weder gespeichert noch gesendet.</p>
-  <nav class="klein"><a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/ueber/">Über {{NAME}}</a></nav>
+  <p class="klein">Eine Orientierungshilfe, kein Urteil: Menschen sind erfinderischer als jede Liste. Deine Eingaben bleiben in deinem Browser und werden weder gespeichert noch gesendet.</p>
+  <nav class="klein"><a href="/namen/">Alle Vornamen</a> · <a href="/nachnamen/">Alle Nachnamen</a> · <a href="/woerter/">Wörter erklärt</a> · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/ueber/">Über {{NAME}}</a></nav>
 </footer>
 
 <script src="/reim.js"></script>
