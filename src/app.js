@@ -50,6 +50,21 @@
     return b;
   }
 
+  function hinweisKarte(meta, stufe) {
+    var li = el('li', 'treffer treffer-hinweis');
+    var kopf = el('div', 'treffer-kopf');
+    var links = el('div');
+    links.appendChild(el('div', 'wort', 'Eine diskriminierende Beleidigung. Aus Rücksicht nennen wir sie nicht.'));
+    links.appendChild(el('div', 'meta', meta));
+    var st = el('div', 'stufe');
+    st.appendChild(el('span', 'punkte', punkte(stufe)));
+    st.appendChild(document.createTextNode(' ' + STUFEN[stufe]));
+    kopf.appendChild(links);
+    kopf.appendChild(st);
+    li.appendChild(kopf);
+    return li;
+  }
+
   function karte(klartext, meta, stufe, kommentar) {
     var li = el('li', 'treffer');
     var kopf = el('div', 'treffer-kopf');
@@ -105,9 +120,11 @@
       return karte(k.text, '„' + (v + ' ' + n).trim() + '“ klingt wie …', k.stufe, k.nachname.kommentar || k.vorname.kommentar);
     });
     var voll = r.voll.slice(0, 8).map(function (h) {
+      if (h.nur_hinweis) return hinweisKarte((h.teil === 'vorname' ? v : n) + ' reimt sich auf …', h.stufe);
       return karte(h.anzeige, (h.teil === 'vorname' ? v : n) + ' reimt sich auf …', h.stufe, h.kommentar);
     });
     var halb = r.halb.slice(0, 6).map(function (h) {
+      if (h.nur_hinweis) return hinweisKarte((h.teil === 'vorname' ? v : n) + ' klingt ähnlich wie …', h.stufe);
       return karte(h.anzeige, (h.teil === 'vorname' ? v : n) + ' klingt ähnlich wie …', h.stufe, h.kommentar);
     });
     var hin = r.hinweise.map(function (h) {
@@ -198,9 +215,9 @@
     });
   }
 
-  Promise.all([laden('schimpfwoerter.json'), laden('namen_als_spott.json')]).then(function (res) {
+  Promise.all([laden('schimpfwoerter.json'), laden('namen_als_spott.json'), laden('hinweise.json')]).then(function (res) {
     daten = { woerter: res[0], spott: res[1] };
-    index = Reim.baueIndex(daten.woerter);
+    index = Reim.baueIndex(daten.woerter.concat(res[2]));
     start();
   }).catch(function () {
     var f = $('fehler');

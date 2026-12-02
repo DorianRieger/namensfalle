@@ -23,7 +23,8 @@ const INDEX_AN = process.env.INDEX === '1';
 const BASE = 'https://' + cfg.domain;
 
 const daten = { woerter: read('schimpfwoerter.json'), spott: read('namen_als_spott.json') };
-const index = Reim.baueIndex(daten.woerter);
+const hinweise = read('hinweise.json'); // nur Lautschlüssel, keine lesbaren Wörter
+const index = Reim.baueIndex(daten.woerter.concat(hinweise));
 const vornamen = read('vornamen.json');
 const nachnamen = read('nachnamen.json');
 
@@ -45,7 +46,13 @@ function headExtra(urlPath, indexierbar) {
 }
 
 // ---------- Vorgerenderte (zensierte) Ergebnisliste ----------
+const HINWEIS_TEXT = 'Eine diskriminierende Beleidigung. Aus Rücksicht nennen wir sie nicht.';
 function staticKarte(h) {
+  if (h.nur_hinweis) {
+    return '<li class="treffer treffer-hinweis"><div class="treffer-kopf"><div><div class="wort">' + esc(HINWEIS_TEXT) + '</div>' +
+      '<div class="meta">' + (h.typ === 'voll' ? 'reimt sich' : 'klingt ähnlich') + '</div></div>' +
+      '<div class="stufe"><span class="punkte">' + punkte(3) + '</span> ' + STUFEN[3] + '</div></div></li>';
+  }
   return '<li class="treffer"><div class="treffer-kopf"><div><div class="wort">' + esc(Reim.zensiere(h.anzeige)) + '</div>' +
     '<div class="meta">' + (h.typ === 'voll' ? 'reimt sich' : 'klingt ähnlich') + '</div></div>' +
     '<div class="stufe"><span class="punkte">' + punkte(h.stufe) + '</span> ' + STUFEN[h.stufe] + '</div></div></li>';
@@ -163,7 +170,7 @@ fs.mkdirSync(DIST, { recursive: true });
 // Statische Dateien
 ['style.css', 'app.js', 'reim.js'].forEach(f => fs.copyFileSync(path.join(SRC, f), path.join(DIST, f)));
 fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
-['schimpfwoerter.json', 'namen_als_spott.json'].forEach(f => {
+['schimpfwoerter.json', 'namen_als_spott.json', 'hinweise.json'].forEach(f => {
   // minifiziert ausliefern
   write('data/' + f, JSON.stringify(read(f)));
 });

@@ -123,7 +123,7 @@
   function sortiereTreffer(liste) {
     return liste.sort(function (x, y) {
       if (y.stufe !== x.stufe) return y.stufe - x.stufe;
-      return x.anzeige.localeCompare(y.anzeige, 'de');
+      return String(x.anzeige).localeCompare(String(y.anzeige), 'de');
     });
   }
 
@@ -142,8 +142,11 @@
       }
       if (!bester) continue;
       var e = index[i].eintrag;
+      // Hinweis-Einträge nur bei echtem Reim (sonst zu viele Fehlalarme)
+      if (e.nur_hinweis && bester !== 'voll') continue;
       var hit = {
-        wort: e.wort,
+        wort: e.nur_hinweis ? '' : e.wort,
+        nur_hinweis: !!e.nur_hinweis,
         form_e: e.form_e || null,
         art: e.art,
         stufe: e.stufe,
@@ -151,7 +154,7 @@
         typ: bester,
         via: via,
         teil: teil,
-        anzeige: kapital(via === 'form_e' ? e.form_e : e.wort),
+        anzeige: e.nur_hinweis ? '' : kapital(via === 'form_e' ? e.form_e : e.wort),
         eintrag: e
       };
       (bester === 'voll' ? res.voll : res.halb).push(hit);
@@ -173,9 +176,9 @@
   function baueKombis(vorHits, nachHits) {
     var kombis = [];
     vorHits.forEach(function (a) {
-      if (a.art !== 'adjektiv') return;
+      if (a.art !== 'adjektiv' || a.nur_hinweis) return;
       nachHits.forEach(function (b) {
-        if (b.art !== 'nomen') return;
+        if (b.art !== 'nomen' || b.nur_hinweis) return;
         var beideVoll = a.typ === 'voll' && b.typ === 'voll';
         var stufe = Math.min(3, Math.max(a.stufe, b.stufe) + (beideVoll ? 1 : 0));
         kombis.push({

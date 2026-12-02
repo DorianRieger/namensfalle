@@ -1,0 +1,158 @@
+[
+ {
+  "keys_override": [
+   {
+    "k1": "ast",
+    "k2": null,
+    "einsilbig": true
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "i",
+    "k2": "asti",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "o",
+    "k2": "ongo",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "i",
+    "k2": "indi",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "el",
+    "k2": "uXtel",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "e",
+    "k2": "unte",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "e",
+    "k2": "ake",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "a",
+    "k2": "ega",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "a",
+    "k2": "Yna",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "ak",
+    "k2": null,
+    "einsilbig": true
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "ot",
+    "k2": "agot",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ },
+ {
+  "keys_override": [
+   {
+    "k1": "i",
+    "k2": "uli",
+    "einsilbig": false
+   }
+  ],
+  "stufe": 3,
+  "art": "nomen",
+  "genus": "m",
+  "nur_hinweis": true
+ }
+]

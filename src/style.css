@@ -84,3 +84,6 @@ input:focus { outline: none; border-color: var(--akzent); }
 .chip:hover { border-color: var(--akzent); }
 .widget-titel { margin: 0 0 12px; font-weight: 800; }
 .text p { margin: 0 0 14px; }
+
+.treffer-hinweis { border-left: 4px solid var(--rot); }
+.treffer-hinweis .wort { font-size: 1rem; letter-spacing: 0; }

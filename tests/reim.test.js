@@ -7,7 +7,9 @@ const Reim = require('../src/reim.js');
 
 const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', f), 'utf8'));
 const daten = { woerter: read('schimpfwoerter.json'), spott: read('namen_als_spott.json') };
+const hinweise = read('hinweise.json');
 const index = Reim.baueIndex(daten.woerter);
+const indexH = Reim.baueIndex(daten.woerter.concat(hinweise));
 
 let ok = 0, fail = 0;
 function test(name, fn) {
@@ -100,6 +102,17 @@ test('Sortierung: Schlimmstes zuerst (Stufe absteigend)', () => {
   for (let i = 1; i < r.voll.length; i++) {
     assert.ok(r.voll[i - 1].stufe >= r.voll[i].stufe, 'Volltreffer nicht sortiert');
   }
+});
+
+test('Hinweis-Einträge: keine lesbaren Wörter, nie in Kombis, nie mit Klartext', () => {
+  hinweise.forEach(h => { assert.ok(!h.wort && !h.form_e, 'lesbares Wort in hinweise.json'); });
+  const treffer = [];
+  JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'vornamen.json'), 'utf8')).forEach(n => {
+    const r = Reim.pruefe(n.name, '', daten, indexH);
+    r.voll.concat(r.halb).filter(x => x.nur_hinweis).forEach(x => { assert.strictEqual(x.anzeige, ''); treffer.push(n.name); });
+    assert.ok(r.kombis.every(k => !k.vorname.nur_hinweis && !k.nachname.nur_hinweis));
+  });
+  console.log('       Vornamen mit Hinweis: ' + treffer.length + ' (' + treffer.slice(0, 12).join(', ') + ')');
 });
 
 console.log('\n' + ok + ' bestanden, ' + fail + ' fehlgeschlagen');
