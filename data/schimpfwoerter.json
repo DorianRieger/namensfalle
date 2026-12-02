@@ -2512,5 +2512,122 @@
   "stufe": 1,
   "kommentar": null,
   "keys_override": null
+ },
+ {
+  "wort": "Cuck",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Incel",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Soyboy",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Normie",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Boomer",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Bozo",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Karen",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Wannabe",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Pussy",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 2,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Whore",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 3,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "f"
+ },
+ {
+  "wort": "Virgin",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Freak",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
+ },
+ {
+  "wort": "Bot",
+  "form_e": null,
+  "art": "nomen",
+  "stufe": 1,
+  "kommentar": null,
+  "keys_override": null,
+  "genus": "m"
  }
 ]
